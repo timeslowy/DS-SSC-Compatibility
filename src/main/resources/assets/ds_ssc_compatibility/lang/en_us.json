@@ -1,0 +1,10 @@
+{
+  "ds_ssc_compatibility.configuration.title": "DS-SSC Compatibility",
+  "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml": "DS-SSC Compatibility",
+  "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml.title": "Food Authority",
+  "ds_ssc_compatibility.configuration.foodAuthority": "Coexisting Food Authority",
+  "ds_ssc_compatibility.configuration.foodAuthority.tooltip": "Which food rules apply when a player is both a Dragon Survival dragon and a Shape Shifter Curse non-original form. UNCHANGED preserves the old behavior. The chosen side wins completely; if it has no rule for an item, vanilla behavior applies and the other side does not take over.",
+  "ds_ssc_compatibility.configuration.foodAuthority.unchanged": "Unchanged (both mods active)",
+  "ds_ssc_compatibility.configuration.foodAuthority.dragon_survival": "Dragon Survival rules",
+  "ds_ssc_compatibility.configuration.foodAuthority.shape_shifter_curse": "Shape Shifter Curse rules"
+}

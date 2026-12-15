@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        mavenLocal()
+        gradlePluginPortal()
+        maven { url = 'https://maven.neoforged.net/releases' }
+        // Sinytra：org.sinytra.adapter.userdev 插件（为 run 配置挂载干净 MC 制品）
+        maven { url = 'https://maven.su5ed.dev/releases' }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.8.0'
+}

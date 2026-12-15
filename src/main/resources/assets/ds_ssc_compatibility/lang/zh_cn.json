@@ -1,0 +1,10 @@
+{
+  "ds_ssc_compatibility.configuration.title": "DS-SSC 兼容",
+  "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml": "DS-SSC 兼容",
+  "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml.title": "食性权威",
+  "ds_ssc_compatibility.configuration.foodAuthority": "并存时的食性权威",
+  "ds_ssc_compatibility.configuration.foodAuthority.tooltip": "当玩家既是龙之生存的龙、又是幻形者诅咒的非原形时，以哪一方的食物规则为准。UNCHANGED 保持原来的双方同时生效；选中一方后以该方为准，该方没有规定的物品按原版处理，不再回退给另一方。",
+  "ds_ssc_compatibility.configuration.foodAuthority.unchanged": "保持不变（双方同时生效）",
+  "ds_ssc_compatibility.configuration.foodAuthority.dragon_survival": "以龙之生存为准",
+  "ds_ssc_compatibility.configuration.foodAuthority.shape_shifter_curse": "以幻形者诅咒为准"
+}
