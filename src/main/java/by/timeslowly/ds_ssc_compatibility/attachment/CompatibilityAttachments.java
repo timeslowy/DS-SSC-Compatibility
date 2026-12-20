@@ -24,6 +24,15 @@ public final class CompatibilityAttachments {
                     .sync(ByteBufCodecs.BOOL)
                     .build());
 
+    /**
+     * Server-authoritative answer to whether this player's Shape Shifter Curse powers are currently
+     * suspended. It is derived from the server config and both form states, never stored on disk.
+     */
+    public static final DeferredHolder<AttachmentType<?>, AttachmentType<Boolean>> SSC_ABILITIES_SUSPENDED =
+            REGISTRY.register("ssc_abilities_suspended", () -> AttachmentType.builder(() -> false)
+                    .sync(ByteBufCodecs.BOOL)
+                    .build());
+
     private CompatibilityAttachments() {
     }
 }

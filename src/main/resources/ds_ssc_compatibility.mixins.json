@@ -5,7 +5,11 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "ApoliPowerAccessor",
+    "ApoliPowerActiveMixin",
+    "ApoliPowerHolderAccessor",
+    "ApoliPowerHolderMixin",
     "ApoliModifyFoodPowerMixin",
+    "ApoliTogglePowerAccessor",
     "DragonFoodHandlerMixin",
     "ItemExtensionFoodMixin",
     "PehkuiScaleUtilsMixin",

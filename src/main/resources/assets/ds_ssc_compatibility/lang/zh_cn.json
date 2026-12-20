@@ -1,7 +1,9 @@
 {
   "ds_ssc_compatibility.configuration.title": "DS-SSC 兼容",
   "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml": "DS-SSC 兼容",
-  "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml.title": "食性权威",
+  "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml.title": "兼容选项",
+  "ds_ssc_compatibility.configuration.allowConcurrentAbilities": "允许并存技能与被动共同生效",
+  "ds_ssc_compatibility.configuration.allowConcurrentAbilities.tooltip": "默认开启，双方技能与被动共同生效。关闭后，仅当玩家同时是龙之生存的龙与幻形者诅咒的非原形时，暂停幻形者诅咒一方的技能与被动，龙之生存不受影响。本项只处理幻形者诅咒形态、额外能力与天赋授予的 Apoli 能力，不关闭形态本身、模型与尺寸、食性规则、核心法力登记或按物品 ID 授予的饰品能力；食性仍由食性权威配置决定。",
   "ds_ssc_compatibility.configuration.foodAuthority": "并存时的食性权威",
   "ds_ssc_compatibility.configuration.foodAuthority.tooltip": "当玩家既是龙之生存的龙、又是幻形者诅咒的非原形时，以哪一方的食物规则为准。UNCHANGED 保持原来的双方同时生效；选中一方后以该方为准，该方没有规定的物品按原版处理，不再回退给另一方。",
   "ds_ssc_compatibility.configuration.foodAuthority.unchanged": "保持不变（双方同时生效）",

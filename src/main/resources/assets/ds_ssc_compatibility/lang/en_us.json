@@ -1,7 +1,9 @@
 {
   "ds_ssc_compatibility.configuration.title": "DS-SSC Compatibility",
   "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml": "DS-SSC Compatibility",
-  "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml.title": "Food Authority",
+  "ds_ssc_compatibility.configuration.section.ds.ssc.compatibility.server.toml.title": "Compatibility Options",
+  "ds_ssc_compatibility.configuration.allowConcurrentAbilities": "Allow Coexisting Abilities and Passives",
+  "ds_ssc_compatibility.configuration.allowConcurrentAbilities.tooltip": "Enabled by default: both sides keep their skills and passives. When disabled, only a player who is both a Dragon Survival dragon and in a non-original Shape Shifter Curse form has Shape Shifter Curse skills and passives suspended; Dragon Survival is unaffected. This covers Apoli powers granted by Shape Shifter Curse forms, extra powers and perks. It does not disable the form itself, its model or size, eating rules, core mana registration, or accessory powers granted under an item ID. Food eating rules remain controlled by Food Authority.",
   "ds_ssc_compatibility.configuration.foodAuthority": "Coexisting Food Authority",
   "ds_ssc_compatibility.configuration.foodAuthority.tooltip": "Which food rules apply when a player is both a Dragon Survival dragon and a Shape Shifter Curse non-original form. UNCHANGED preserves the old behavior. The chosen side wins completely; if it has no rule for an item, vanilla behavior applies and the other side does not take over.",
   "ds_ssc_compatibility.configuration.foodAuthority.unchanged": "Unchanged (both mods active)",

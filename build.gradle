@@ -78,6 +78,9 @@ neoForge {
         // The gametest system is also enabled by default for other run configs under the /test command.
         gameTestServer {
             type = "gameTestServer"
+            // Keep the headless suite away from the developer's client run/mods (Sodium et al.
+            // are client-only). This directory is generated on demand and is not a save.
+            gameDirectory = file('build/gametest-run')
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
 

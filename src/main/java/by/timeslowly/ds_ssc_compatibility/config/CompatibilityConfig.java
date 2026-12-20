@@ -5,6 +5,7 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 public final class CompatibilityConfig {
     public static final ModConfigSpec SPEC;
     public static final ModConfigSpec.EnumValue<FoodAuthority> FOOD_AUTHORITY;
+    public static final ModConfigSpec.BooleanValue ALLOW_CONCURRENT_ABILITIES;
 
     static {
         ModConfigSpec.Builder builder = new ModConfigSpec.Builder();
@@ -19,6 +20,16 @@ public final class CompatibilityConfig {
                         "This is a server-side setting; clients receive the value from the server."
                 )
                 .defineEnum("foodAuthority", FoodAuthority.UNCHANGED);
+
+        ALLOW_CONCURRENT_ABILITIES = builder
+                .comment(
+                        "Whether Shape Shifter Curse skills and passives may stay effective alongside a Dragon Survival dragon.",
+                        "true keeps both sides active. false suspends only Shape Shifter Curse powers for a player who is simultaneously a Dragon Survival dragon and in a Shape Shifter Curse non-original form; Dragon Survival stays untouched.",
+                        "The switch is scoped to Apoli powers granted by Shape Shifter Curse forms, extra powers and perks. It does not disable the form itself, its model or size, food rules, core mana registration, or accessory powers granted under an item id.",
+                        "Food eating rules remain controlled by foodAuthority.",
+                        "This is a server-side setting; clients receive the authoritative per-player state from the server."
+                )
+                .define("allowConcurrentAbilities", true);
 
         SPEC = builder.build();
     }
