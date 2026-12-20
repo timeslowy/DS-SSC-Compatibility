@@ -8,6 +8,7 @@
     "ApoliModifyFoodPowerMixin",
     "DragonFoodHandlerMixin",
     "ItemExtensionFoodMixin",
+    "PehkuiScaleUtilsMixin",
     "ShapeShifterCustomEdibleMixin"
   ],
   "client": [

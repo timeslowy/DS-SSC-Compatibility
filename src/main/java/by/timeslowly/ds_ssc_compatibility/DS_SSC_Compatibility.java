@@ -2,6 +2,7 @@ package by.timeslowly.ds_ssc_compatibility;
 
 import by.timeslowly.ds_ssc_compatibility.config.CompatibilityConfig;
 import by.timeslowly.ds_ssc_compatibility.client.ClientCompat;
+import by.timeslowly.ds_ssc_compatibility.attachment.CompatibilityAttachments;
 import com.mojang.logging.LogUtils;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -20,6 +21,7 @@ public class DS_SSC_Compatibility {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public DS_SSC_Compatibility(IEventBus modEventBus, ModContainer modContainer) {
+        CompatibilityAttachments.REGISTRY.register(modEventBus);
         modContainer.registerConfig(ModConfig.Type.SERVER, CompatibilityConfig.SPEC);
         if (FMLEnvironment.dist == Dist.CLIENT) {
             ClientCompat.registerConfigScreen(modContainer);
