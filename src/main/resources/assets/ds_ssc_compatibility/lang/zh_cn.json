@@ -8,5 +8,8 @@
   "ds_ssc_compatibility.configuration.foodAuthority.tooltip": "当玩家既是龙之生存的龙、又是幻形者诅咒的非原形时，以哪一方的食物规则为准。UNCHANGED 保持原来的双方同时生效；选中一方后以该方为准，该方没有规定的物品按原版处理，不再回退给另一方。",
   "ds_ssc_compatibility.configuration.foodAuthority.unchanged": "保持不变（双方同时生效）",
   "ds_ssc_compatibility.configuration.foodAuthority.dragon_survival": "以龙之生存为准",
-  "ds_ssc_compatibility.configuration.foodAuthority.shape_shifter_curse": "以幻形者诅咒为准"
+  "ds_ssc_compatibility.configuration.foodAuthority.shape_shifter_curse": "以幻形者诅咒为准",
+  "ds_ssc_compatibility.configuration.suppressSscProgression": "抑制共存时的幻形者诅咒进退化",
+  "ds_ssc_compatibility.configuration.suppressSscProgression.tooltip": "默认关闭。开启后，当玩家是龙之生存的龙且处于已启用幻形者诅咒的形态（包括启用模组后的原版形态）时，冻结本能值、已有持续效果的剩余时间与速率显示，阻止新的本能效果和阈值进化，并阻止诅咒之月以及催化剂/抑制剂改变形态。也会阻止龙形态下首次进入非原版形态。已开始的变形会正常完成；若开启时已处于诅咒之月生效状态，会清除月相标记并保留当前形态。四种催化剂/抑制剂会被直接拒绝使用并提示“已抑制”。",
+  "message.ds_ssc_compatibility.suppressed": "服务端配置已抑制共存形态下的SSC进/退化，因而无法使用此物品。"
 }

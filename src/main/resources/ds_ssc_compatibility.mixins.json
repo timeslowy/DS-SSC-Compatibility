@@ -10,10 +10,14 @@
     "ApoliPowerHolderMixin",
     "ApoliModifyFoodPowerMixin",
     "ApoliTogglePowerAccessor",
+    "CursedMoonMixin",
     "DragonFoodHandlerMixin",
+    "InstinctUtilsMixin",
     "ItemExtensionFoodMixin",
     "PehkuiScaleUtilsMixin",
-    "ShapeShifterCustomEdibleMixin"
+    "ShapeShifterCustomEdibleMixin",
+    "SscTransformItemMixin",
+    "TransformRelatedItemsMixin"
   ],
   "client": [
     "AppleSkinDragonOverlayMixin",
