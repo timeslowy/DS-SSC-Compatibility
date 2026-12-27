@@ -28,6 +28,7 @@ public final class CompatibilityConfig {
                         "true keeps both sides active. false suspends only Shape Shifter Curse powers for a player who is simultaneously a Dragon Survival dragon and in a Shape Shifter Curse non-original form; Dragon Survival stays untouched.",
                         "The switch is scoped to Apoli powers granted by Shape Shifter Curse forms, extra powers and perks. It does not disable the form itself, its model or size, food rules, core mana registration, or accessory powers granted under an item id.",
                         "Food eating rules remain controlled by foodAuthority.",
+                        "Note: when false, Shape Shifter Curse powers that trigger instinct changes from item use are suspended too (for example the catalyst/golden-apple ActionOnItemUsePower). Eating a catalyst then does not increase instinct even when suppressSscProgression is false.",
                         "This is a server-side setting; clients receive the authoritative per-player state from the server."
                 )
                 .define("allowConcurrentAbilities", true);
@@ -38,6 +39,7 @@ public final class CompatibilityConfig {
                         "While active, the current instinct value and remaining sustained-effect durations are frozen, the displayed instinct rate is zero, new instinct effects are ignored, and the four Shape Shifter Curse catalyst/inhibitor items are refused with a message.",
                         "This also blocks entering the first non-original Shape Shifter Curse form while the player is a dragon.",
                         "Already-running transformations finish normally. Enabling while a cursed-moon transform is already recorded clears the pending moon reversal without changing the current form.",
+                        "This option is independent of allowConcurrentAbilities. If allowConcurrentAbilities is false, Shape Shifter Curse item-use powers that trigger instinct changes (such as the catalyst/golden-apple ActionOnItemUsePower) are already suspended; eating a catalyst cannot increase instinct even with this option disabled.",
                         "Default false preserves the old behavior. This is a server-side setting."
                 )
                 .define("suppressSscProgression", false);
